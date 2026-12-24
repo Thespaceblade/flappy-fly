@@ -1,6 +1,12 @@
-# Flappy Fly
+<h1 align="center">Flappy Fly</h1>
+
+<p align="center">Can a fruit fly's real brain wiring play Flappy Bird?</p>
+
+<img src=".github/images/play.jpg" width="100%" alt="Flappy Fly">
 
 **Research question:** Does a fixed MaleCNS-derived circuit help a trained flap readout play Flappy Bird better than a topology-shuffled control?
+
+On the right, each cell is part of the fly circuit driving the bird, lit by its activity.
 
 See [RESEARCH.md](RESEARCH.md). Game **mechanics** come from the original Android Flappy Bird via [reFlappy](https://github.com/THEN00P/reFlappy); **sprites** from [floppybird](https://github.com/nebez/floppybird). Attribution: [THIRD_PARTY.md](THIRD_PARTY.md).
 
