@@ -1,4 +1,8 @@
-<h1 align="center">Flappy Fly</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Flappy Fly: a fruit fly's real brain wiring, playing Flappy Bird">
+</picture>
 
 <p align="center">Can a fruit fly's real brain wiring play Flappy Bird?</p>
 
